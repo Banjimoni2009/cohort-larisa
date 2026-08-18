@@ -1,0 +1,27 @@
+h4 {
+    background-color: aqua;
+    color: aliceblue;
+    border-radius: 20px;
+    margin: 30px;
+    font-style: italic;
+    padding: 10px;
+    text-align: center;
+ }
+ .lazarus {
+    background-color: burlywood;
+    color: aliceblue;
+    border-radius: 20px;
+    margin: 30px;
+    font-style: italic;
+    padding: 10px;
+    text-align: center;
+ }
+ #lazarus {
+    background-color: tomato;
+    color: aliceblue;
+    border-radius: 20px;
+    margin: 30px;
+    font-style: italic;
+    padding: 10px;
+    text-align: center;    
+ }
